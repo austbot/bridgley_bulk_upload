@@ -1,0 +1,103 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Bridgely Bulk Upload",
+  "description": "Schema for uploading children to Bridgely via the bulk API.",
+  "anyOf": [
+    {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/child"
+      }
+    },
+    {
+      "type": "object",
+      "required": ["children"],
+      "properties": {
+        "children": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/child"
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "child": {
+      "type": "object",
+      "required": [
+        "firstName",
+        "lastName",
+        "gender",
+        "dateOfBirth",
+        "communitySfid",
+        "programId",
+        "description"
+      ],
+      "properties": {
+        "externalId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "firstName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "middleName": {
+          "type": "string"
+        },
+        "lastName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "gender": {
+          "type": "string",
+          "enum": ["Male", "Female", "Boy", "Girl", "Non-binary", "Other"]
+        },
+        "dateOfBirth": {
+          "type": "string",
+          "format": "date"
+        },
+        "birthMonth": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 12
+        },
+        "communitySfid": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9]{15,18}$"
+        },
+        "programId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9]{15,18}$"
+        },
+        "attendSchool": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "photoPath": {
+          "type": "string"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "customFields": {
+          "type": "object",
+          "description": "Additional Bridgely fields that should be merged into the payload.",
+          "additionalProperties": {
+            "type": ["string", "number", "boolean", "null"]
+          }
+        }
+      },
+      "additionalProperties": true
+    }
+  }
+}

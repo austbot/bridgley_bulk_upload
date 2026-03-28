@@ -1,0 +1,21 @@
+# Ignore everything by default
+*
+
+# Allow tracked toolkit files
+!.gitignore
+!bridgely_client.py
+!upload_students.py
+!legacy_upload_students.py
+!requirements.txt
+!bulk_upload/
+!bulk_upload_docs/
+!tests/
+
+# Allow contents of kept directories
+!bulk_upload/**
+!bulk_upload_docs/**
+!tests/**
+
+# Re-ignore typical build artifacts inside allowed dirs
+bulk_upload/**/__pycache__/
+tests/**/__pycache__/

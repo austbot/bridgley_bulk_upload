@@ -1,0 +1,33 @@
+[
+  {
+    "externalId": "example-mariana-001",
+    "firstName": "Mariana",
+    "lastName": "González García",
+    "gender": "Female",
+    "dateOfBirth": "2014-05-13",
+    "communitySfid": "a0vVT00000Rh3CnYAJ",
+    "programId": "a0xVT000007jBrJYAU",
+    "description": "Mariana enjoys drawing and dreams of becoming an architect.",
+    "attendSchool": true,
+    "photoPath": "photos/mariana_gonzalez.jpg",
+    "customFields": {
+      "liveWith": "Both biological parents",
+      "siblingsNumber": "2"
+    }
+  },
+  {
+    "firstName": "Luis",
+    "lastName": "Ortega Díaz",
+    "gender": "Male",
+    "dateOfBirth": "2013-11-02",
+    "communitySfid": "a0vVT00000Rh3CnYAJ",
+    "programId": "a0xVT000007jBrJYAU",
+    "description": "Luis loves soccer and wants to become a doctor.",
+    "attendSchool": true,
+    "photoPath": "photos/luis_ortega.jpg",
+    "customFields": {
+      "aimWhenGrowUp": "Doctor",
+      "liveWith": "Mother only"
+    }
+  }
+]
